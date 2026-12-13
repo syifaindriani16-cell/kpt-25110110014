@@ -1,0 +1,12 @@
+test_batas_langkah (test_benar.TesKasus21.test_batas_langkah) ... ok
+test_generator_sumur (test_benar.TesKasus21.test_generator_sumur) ... ok
+test_inti_sama_dengan_acuan (test_benar.TesKasus21.test_inti_sama_dengan_acuan) ... ok
+test_invarian (test_benar.TesKasus21.test_invarian) ... ok
+test_paralel_sama_dengan_serial (test_benar.TesKasus21.test_paralel_sama_dengan_serial) ... ok
+test_potong_dari_data_bukan_dari_worker (test_benar.TesKasus21.test_potong_dari_data_bukan_dari_worker) ... ok
+test_serial_deterministik (test_benar.TesKasus21.test_serial_deterministik) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 1.707s
+
+OK

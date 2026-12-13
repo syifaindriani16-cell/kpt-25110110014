@@ -1,0 +1,3 @@
+# tambahkan ke .gitignore bawaan GitHub (Python)
+data/*.bin
+data/*.png
